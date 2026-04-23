@@ -1,0 +1,82 @@
+body {
+    font-family: Montserrat, serif;
+    font-size: 12pt;
+    line-height: 1.6;
+}
+
+.portada {
+    text-align: center;
+    padding-top: 20%;
+}
+
+.portada img {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.portada h1 {
+    font-size: 2em;
+    margin-top: 10px;
+}
+
+.portada p {
+    font-size: 1em;
+    color: gray;
+}
+
+figcaption {
+    text-align: center;
+    font-style: italic;
+    color: gray;
+    margin-top: 5px;
+}
+
+figure {
+    page-break-inside: avoid;
+    text-align: center;
+}
+h1 {
+    font-size: 30pt;
+}
+
+h2 {
+    font-size: 26pt;
+}
+
+h3 {
+    font-size: 22pt;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+    margin: 0 auto;
+}
+
+blockquote {
+    border-left: 4px solid orange;
+    background-color: #fff8e1;
+    padding: 10px 15px;
+    margin: 15px 0;
+    font-style: normal;
+    page-break-inside: avoid;
+}
+
+p {
+    text-align: justify;
+}
+
+h2, h3 {
+    page-break-after: avoid;
+    page-break-inside: avoid;
+}
+
+h2 + p, h3 + p {
+    page-break-before: avoid;
+}
+
+p {
+    page-break-inside: avoid;
+    orphans: 4;
+    widows: 4;
+}

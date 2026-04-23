@@ -1,0 +1,9 @@
+Generación archivo EPUB
+
+    pandoc manual_termosmart.md -o manual_termosmart.epub --css estilo.css
+
+Generación archivo PDF
+
+    pandoc manual_termosmart.md -o manual_termosmart.pdf --pdf-engine="C:\Program Files\wkhtmltopdf\bin\wkhtmltopdf.exe" --css estilo.css
+    pandoc manual_termosmart.md -o manual_termosmart.pdf --pdf-engine="C:\Program Files\wkhtmltopdf\bin\wkhtmltopdf.exe" --css estilo.css --pdf-engine-opt="--footer-html" --pdf-engine-opt="C:\Users\Matias\Desktop\Enertik\Proyectos\Manuales\Termosmart\footer.html"
+    pandoc manual_termosmart.md -o manual_termosmart.pdf --pdf-engine="C:\Program Files\wkhtmltopdf\bin\wkhtmltopdf.exe" --css estilo.css --pdf-engine-opt="--footer-html" --pdf-engine-opt="C:\Users\Matias\Desktop\Enertik\Proyectos\Manuales\Termosmart\footer.html" --pdf-engine-opt="--margin-top" --pdf-engine-opt="11" --pdf-engine-opt="--margin-right" --pdf-engine-opt="10" --pdf-engine-opt="--margin-bottom" --pdf-engine-opt="15" --pdf-engine-opt="--margin-left" --pdf-engine-opt="10"
